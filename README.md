@@ -1,16 +1,54 @@
-# React + Vite
+React Router Simple Navigation App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React application that demonstrates navigation between pages using React Router DOM. The app includes multiple pages and a navigation menu that allows smooth transitions without page reloads.
 
-Currently, two official plugins are available:
+Features
+Home Page
+About Page
+Contact Page
+Navigation Menu
+Smooth navigation (no page refresh)
+Tech Stack
+React (Functional Components)
+React Router DOM
+Installation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Install dependencies first:
 
-## React Compiler
+npm install react-router-dom
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Then start the development server:
 
-## Expanding the ESLint configuration
+npm start
+Routing Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The app uses BrowserRouter, Routes, and Route to handle navigation between pages.
+
+Example structure:
+
+/ → Home Page
+/about → About Page
+/contact → Contact Page
+Navigation
+
+Navigation is handled using Link from react-router-dom.
+
+⚠️ The app does not use <a> tags to avoid full page reloads.
+
+Project Requirements Met
+
+✔ Uses BrowserRouter
+✔ Uses Routes and Route
+✔ Uses Link for navigation
+✔ Functional components only
+✔ No class components
+✔ No page refresh during navigation
+
+Expected Behavior
+
+When running the app:
+
+A navigation bar is displayed
+Users can switch pages instantly
+Each page shows different content
+Layout remains clean and simple
